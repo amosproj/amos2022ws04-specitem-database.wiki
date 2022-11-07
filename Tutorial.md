@@ -6,7 +6,9 @@
 
 # How to connect to the database
 1. Open the `SpecitemDatabaseApplication.java` file and run it.
+
 or
+
 1. Run the `SQL Shell (psql)`.
 2. Execute `\c specitems`.
 3. Run `\dt` to display all avaiable tables in the `specitems` database.
