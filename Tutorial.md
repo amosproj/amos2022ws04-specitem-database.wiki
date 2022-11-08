@@ -12,4 +12,4 @@ or
 1. Run `SQL Shell (psql)`.
 2. Execute `\c specitems`.
 3. Run `\dt` to display all avaiable tables in the `specitems` database.
-4. As you are already connected to the database, you can query something like `SELECT * FROM spec_item_entity`.
+4. As you are already connected to the database, you can query something like `SELECT * FROM spec_item_entity;`.
