@@ -1,3 +1,5 @@
+This file format will be used in our project.
+
 ```
 CommitHash: (space, then always some single-line text)(newline)
 CommitDate: (space, then always a single-line date in format "yyyy-MM-dd HH:mm:ss")(newline)
