@@ -13,3 +13,6 @@
 <img width="615" alt="image" src="https://user-images.githubusercontent.com/58821481/202387064-9de1d236-3261-4f32-bdfb-a0cfd10bf34c.png">
 
 Raw text: `{"fingerprint":"fingerprint","shortName":"id","category":"CATEGORY1","lcStatus":"STATUS1","useInstead":"useInstead","traceRefs":[],"longName":"longName","content":"content","commit":{"id":1,"commitHash":"hash","commitMessage":"message","commitTime":"2022-11-17T08:38:17.193018","commitAuthor":"author"},"version":5}`.
+
+4. The terminal output of your IDE should look like this: 
+<img width="877" alt="image" src="https://user-images.githubusercontent.com/58821481/202390314-918956c0-e9c1-4b78-988d-22e6faf6ace5.png">
