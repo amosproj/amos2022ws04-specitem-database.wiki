@@ -8,5 +8,6 @@
 # Expected behaviour
 
 1. Open your browser.
-2. Follow the URL: `localhost:8080/get/<id>`.
-3.
+2. Follow the URL: `localhost:8080/get/<id>`. `<id>`can be "id", "id2" or "id3" as these 3 SpecItems are created by step 2 in the previous section.
+3. You should receive a result which looks like this here: 
+<img width="615" alt="image" src="https://user-images.githubusercontent.com/58821481/202387064-9de1d236-3261-4f32-bdfb-a0cfd10bf34c.png">
