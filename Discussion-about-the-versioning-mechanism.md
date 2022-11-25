@@ -6,4 +6,12 @@
 
 ## Dawid
 
+## Thai
+
+## Georgi
+
+## Tobias
+
+## Kubi
+
 # Problems
