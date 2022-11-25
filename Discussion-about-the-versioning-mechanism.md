@@ -12,7 +12,7 @@ SpecItem object:
 - oldVersions: [OldSpecItemVersion1, OldSpecItemVersion2,...]
 - content
 ```
-As you can see, the attribute `oldVersions` is a list of older versions of the same SpecItem. Here, `OldSpecItemVersion1` could be either a new class or just a string.
+As you can see, the attribute `oldVersions` is a list of older versions of the same SpecItem. Here, `OldSpecItemVersion1` could be either a new class or just a string. The version number can be easily incremented by checking the db if an existing entry is stored already.
 
 That's why I would suggest that we should introduce a new object called `TraceRef` which contains the ID of a SpecItem and the version number of the SpecItem the current SpecItem is referring to.
 
