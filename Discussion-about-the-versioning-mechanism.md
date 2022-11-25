@@ -4,6 +4,14 @@
 
 ## Kevin
 
+In order to handle different versions of a SpecItem, I would like to convert the attribute `traceRefs` of the the SpecItem class into a list.
+```
+SpecItem object:
+- shortName
+- ...
+- traceRefs: [OldSpecItemVersion1, OldSpecItemVersion2,...]
+```
+
 That's why I would suggest that we should introduce a new object called `TraceRef` which contains the ID of a SpecItem and the version number of the SpecItem the current SpecItem is referring to.
 
 ```
