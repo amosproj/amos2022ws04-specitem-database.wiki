@@ -10,6 +10,7 @@ SpecItem object:
 - shortName
 - ...
 - traceRefs: [OldSpecItemVersion1, OldSpecItemVersion2,...]
+- content
 ```
 
 That's why I would suggest that we should introduce a new object called `TraceRef` which contains the ID of a SpecItem and the version number of the SpecItem the current SpecItem is referring to.
