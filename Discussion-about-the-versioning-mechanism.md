@@ -4,6 +4,12 @@
 
 ## Kevin
 
+```
+TraceRef object:
+- ID (shortName) of a SpecItem
+- Version number of a SpecItem
+```
+
 ## Dawid
 
 ## Thai
