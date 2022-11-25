@@ -9,9 +9,10 @@ In order to handle different versions of a SpecItem, I would like to introduce a
 SpecItem object:
 - shortName
 - ...
-- traceRefs: [OldSpecItemVersion1, OldSpecItemVersion2,...]
+- oldVersions: [OldSpecItemVersion1, OldSpecItemVersion2,...]
 - content
 ```
+As you can see, the attribute `oldVersions` is a list of older versions of the same SpecItem. Here, `OldSpecItemVersion1` could be either a new class or just a string.
 
 That's why I would suggest that we should introduce a new object called `TraceRef` which contains the ID of a SpecItem and the version number of the SpecItem the current SpecItem is referring to.
 
