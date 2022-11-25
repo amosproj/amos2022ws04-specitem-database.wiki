@@ -4,7 +4,7 @@
 
 ## Kevin
 
-In order to handle different versions of a SpecItem, I would like to convert the attribute `traceRefs` of the the SpecItem class into a list.
+In order to handle different versions of a SpecItem, I would like to introduce a new attribute `oldVersions` for the SpecItem class.
 ```
 SpecItem object:
 - shortName
