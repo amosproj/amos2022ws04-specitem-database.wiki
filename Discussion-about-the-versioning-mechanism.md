@@ -10,10 +10,10 @@ SpecItem class:
 - ...
 - content
 ```
-`shortName`: our primary key (NOT NULL).
-`version`: a number which is set manually.
-`traceRefs`: an attribute containing the IDs of other SpecItems the current SpecItem is referring to.
-`content`: contains the "real" information (NOT NULL)
+- `shortName`: our primary key (NOT NULL).
+- `version`: a number which is set manually.
+- `traceRefs`: an attribute containing the IDs of other SpecItems the current SpecItem is referring to.
+- `content`: contains the "real" information (NOT NULL)
 
 # Suggestions
 
