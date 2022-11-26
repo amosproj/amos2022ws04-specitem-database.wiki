@@ -35,4 +35,4 @@ The advantage of this approach would be that the current SpecItem always refers 
 
 ## Kubi
 
-# Problems
+# Discussion
