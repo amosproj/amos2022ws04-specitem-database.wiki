@@ -1,5 +1,6 @@
 # Current implementation
 
+Our current implementation of a SpecItem looks like this:
 ```
 SpecItem class:
 - shortName (a.k.a ID/primary key)
@@ -7,7 +8,12 @@ SpecItem class:
 - version
 - traceRefs
 - ...
+- content
 ```
+`shortName`: our primary key (NOT NULL).
+`version`: a number which is set manually.
+`traceRefs`: an attribute containing the IDs of other SpecItems the current SpecItem is referring to.
+`content`: contains the "real" information (NOT NULL)
 
 # Suggestions
 
