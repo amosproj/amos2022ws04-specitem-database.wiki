@@ -123,6 +123,10 @@ After the file has been processed, the table in the DB has the following form:
 - no need to introduce extra data structures
 - no need to preserve the state
 
+What are the possible disadvantages of this approach?
+
+The table might bloat quickly. Depending on the pace of updates and the total number of spec items, it might be worth considering splitting the table into two separate tables: one for the latest versions and the second for revisions.
+
 **What changes are needed?**
 
 Currently, the `shortName` is the primary key of a `SpecItem`. For this approach to work correctly, the primary key has to be transformed into a composite key, i.e., each spec item will be identified by the pair `(SpecItemId, Timestamp)`. Another idea is to have the `fingerprint` as the ID or introduce a new field for this purpose.
