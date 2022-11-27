@@ -29,3 +29,10 @@ The models are objects that are to be stored in database.
 
 ## Repositories
 Repositories serve as connector to the database and provide developers ways to query and save data. There is one repo for each model.
+
+# Frontend
+We use React Router to navigate between pages and components. 
+## Components
+* main_page: This component represents the home page (/).
+* specitems_page: This component represents the page where all specitems are shown and filtered (/specitems). It calls GET method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to be exported specitems in the next component.
+* export_page: This component represents the page where users can export saved specitems to downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
