@@ -111,18 +111,21 @@ After the file has been processed, the table in the DB has the following form:
 
 ### Discussion
 
-How to get the current version or X last versions of the given spec item?
+**How to get the current version or X last versions of the given spec item?**
+
 `SELECT * FROM specitems WHERE ID=0 ORDER BY timestamp LIMIT X` // where X is the number of desired version, `1` for the latest.
 
-What are the advantages of this approach?
+**What are the advantages of this approach?**
+
 - no need to check whether the item already exists
 - no versioning problem in case of the item removal, i.e., version 1, 2, 4 when 3 was deleted
 - simple
 - no need to introduce extra data structures
 - no need to preserve the state
 
-What changes are needed?
-The primary key has to transformed into a composite key, i.e. each spec item will be identified by the pair `(SpecItemId, Timestamp)`.
+**What changes are needed?**
+
+Currently, the `shortName` is the primary key of a `SpecItem`. For this approach to work correctly, the primary key has to be transformed into a composite key, i.e., each spec item will be identified by the pair `(SpecItemId, Timestamp)`. Another idea is to have the `fingerprint` as the ID or introduce a new field for this purpose.
 
 ## Thai
 
