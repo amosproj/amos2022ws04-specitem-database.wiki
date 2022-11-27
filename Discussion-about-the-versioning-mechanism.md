@@ -61,7 +61,7 @@ public class SpecItem {
 
 ### Example
 
-Let's say that the following file is uploaded. For the sake of this example the structure of the file is simplified, and the commit date is represented as `int`.
+Let's say that the following file is uploaded. The file's structure is simplified for this example, and the commit date is represented as `int`.
 
 ```
 CommitHash: 6a066aaf-e2d1-
@@ -116,10 +116,10 @@ How to get the current version or X last versions of the given spec item?
 
 What are the advantages of this approach?
 - no need to check whether the item already exists
-- no versioning problem in case of the item removal, i.e. version 1, 2, 4 when 3 was deleted
+- no versioning problem in case of the item removal, i.e., version 1, 2, 4 when 3 was deleted
 - simple
 - no need to introduce extra data structures
-- no need to preserve state
+- no need to preserve the state
 
 ## Thai
 
