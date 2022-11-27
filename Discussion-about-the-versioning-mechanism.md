@@ -121,6 +121,9 @@ What are the advantages of this approach?
 - no need to introduce extra data structures
 - no need to preserve the state
 
+What changes are needed?
+The primary key has to transformed into a composite key, i.e. each spec item will be identified by the pair `(SpecItemId, Timestamp)`.
+
 ## Thai
 
 ## Georgi
