@@ -1,4 +1,4 @@
-# Introduction# 
+# Introduction
 Welcome to the user's documentation of Specitem Database. This page is meant to teach you how to use the web interface of our application to manage specification items (or specitem for short). 
 
 # Adding or updating 
@@ -7,3 +7,6 @@ On this page, with "Select File" button, you can choose the text file containing
 
 # Viewing/Filtering 
 With the "Show Documents" button from the homepage, you can arrive at a page where there is a table filled with existing specitems to be seen. You can search for the specitems with a short name (ID) or filter out specitems which's contents contain specific words. You can also choose with the checkboxes which columns are to be displayed if the information is too overwhelming. 
+
+# Export file
+At the page where you can view the table of specitems, in the bottom right corners there is a button "Save To Export", with which you can export the (filtered) specitems to a downloadable file in this [format](https://github.com/amosproj/amos2022ws04-specitem-database/wiki/File-Format). To do that, after clicking on that button, you need to go back to the homepage and go to "Export". There, the to-be-exported specitems can be seen. With "Get Download Link" the user can download the text file that represents the specitems.
