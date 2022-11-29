@@ -12,18 +12,18 @@ Carry out the following steps to run the application:
 3. Run the following command: `docker-compose up`.
 4. You can now visit `localhost:3000` and start interacting with the app.
 
-## Option 2: Manual build
+## Option 2: Starting components manually
 
 **Requirements**: Git, Maven, npm, and postgres should be installed on your machine.
 
 If you can't run the docker or option 1 fails to run the app (for whatever reason), you can set up each component of the app manually.
-Please note that you must adjust the configuration file for the manual build to function correctly. To edit the properties, you can run: `vim amos2022ws04-specitem-database/code/src/main/resources/application.properties`. Adjust the file as follows:
+Please note that you must adjust the configuration file for this option to function correctly. To edit the properties, you can run: `vim amos2022ws04-specitem-database/code/src/main/resources/application.properties`. Adjust the file as follows:
 ```
 spring.datasource.url=jdbc:postgresql://localhost:5432/specitems
 spring.datasource.username=dbuser
 spring.datasource.password=user123
 ```
-To run the app manually, follow these steps:
+To run the app, follow these steps:
 1. Open the psql console (`psql postgres`). Create the `specitems` database and the user for interacting with it:
 ```
 CREATE DATABASE specitems;
