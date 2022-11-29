@@ -16,7 +16,14 @@ Carry out the following steps to run the application:
 
 **Requirements**: Git, Maven, npm, and postgres should be installed on your machine.
 
-If, for some reason, you prefer building the project manually, you can do as follows:
+If you can't run the docker or option 1 fails to run the app (for whatever reason), you can run the app manually.
+Please note that you must adjust the configuration file for the manual build to function correctly. To edit the properties, you can run: `vim `. Adjust the file as follows:
+```
+spring.datasource.url=jdbc:postgresql://localhost:5432/specitems
+spring.datasource.username=dbuser
+spring.datasource.password=user123
+```
+To run the app manually, follow these steps:
 1. Open the psql console (`psql postgres`). Create the `specitems` database and the user for interacting with it:
 ```
 CREATE DATABASE specitems;
