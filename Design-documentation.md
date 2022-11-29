@@ -37,7 +37,8 @@ Content: totam]}]magnam][]qui](]ad]ipsam]iure]molestiae]||])]!]{]\t]*]explicabo]
 ```
 On the top of each generated file, there is commit information. All components of a commit but the commit date are randomly generated.
 The interface `CommitProvider` exposes a single method called `generateCommit`, which creates a `Commit` object populated with the necessary information.
-After the commit information, a given number of spec items is appended. Spec items are generated via `SpecItemProvider`. The content of each spec item is generated via `ContentCreator`. To stimulate the real environment, `ContentCreator` generates highly randomized content of various complexity. It can span over multiple lines and have plethora of different characters.
+After the commit information, a given number of spec items is appended. Spec items are generated via `SpecItemProvider`. The content of each spec item is generated via `ContentCreator`. `ContentCreator` generates highly randomized content of various complexity. The created content can span multiple lines and have many different characters.
+The created structure is written to a .txt file with the help of `WriterService`. The writer service also ensures the correct formatting of a file (number of spaces and new lines).
 
 ## Service classes
 Here the applications and business logics are implemented.
