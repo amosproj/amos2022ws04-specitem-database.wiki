@@ -17,7 +17,7 @@ Carry out the following steps to run the application:
 **Requirements**: Git, Maven, npm, and postgres should be installed on your machine.
 
 If you can't run the docker or option 1 fails to run the app (for whatever reason), you can run the app manually.
-Please note that you must adjust the configuration file for the manual build to function correctly. To edit the properties, you can run: `vim `. Adjust the file as follows:
+Please note that you must adjust the configuration file for the manual build to function correctly. To edit the properties, you can run: `vim amos2022ws04-specitem-database/code/src/main/resources/application.properties`. Adjust the file as follows:
 ```
 spring.datasource.url=jdbc:postgresql://localhost:5432/specitems
 spring.datasource.username=dbuser
