@@ -38,5 +38,6 @@ mvn package
 java -jar target/specitem-database-0.0.1-SNAPSHOT.jar 
 ```
 You should see a message that the backend listens on `:8080`.
+
 4. To run the frontend, go back to the root of the project, then change to the frontend folder: `cd frontend/specitem` and run: `npm install && npm start`
-5. You can now visit `localhost:3000` and start interacting with the app.
+5. You can now visit `localhost:3000` and start interacting with the app.  
