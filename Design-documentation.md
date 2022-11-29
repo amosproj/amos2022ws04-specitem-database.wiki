@@ -2,7 +2,7 @@
 ## SpringApplication class
 This is the main class of this application. To run the server, this main class needs to be run.
 ## Controller class
-The Controller class provides the frontend REST API, with which it receives HTTP Request on port 8080 and calls methods from the Service classes to process them. The allowed HTTP-Methods are GET,POST,PUT,DELETE.
+The Controller class provides the frontend REST API, with which it receives HTTP Request on port 8080 and calls methods from the Service classes to process them. The allowed HTTP-Methods are GET, POST, PUT, DELETE.
 ###  Uploading document: 
 > POST -> /upload/{document_name} 
 * saves or updates the text file in the request's body as a document and its related SpecItem. 
@@ -11,11 +11,12 @@ The Controller class provides the frontend REST API, with which it receives HTTP
 * sends status code 400 back if the text file's format is not correct
 
 ## Importer classes
+In order to handle the information that comes with each document we need a tool that parses it. Therefore, we have implemented the function `processFile()` which reads the whole document and separates the commit information at the beginning and each specification item. Afterwards, we use the `getSpecItemsFromString()` function to assign the correct values to each of the specItem's attributes. This happens by the help of a regular expression which matches the values from the new split strings after the document is processed. The same function exists for the commit's data.
 
 ## File generator
 
 The `filegenerator` package consists of a series of interfaces and the corresponding implementations for the file generation.
-The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility create only a specific number of attributes of a spec item, which are chosen at random. 
+The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility to create only a specific number of attributes of a spec item, which are chosen at random. 
 The generation process follows a set of rules to create files that have a rigid structure. The following block depicts an exemplary file that follows the format:
 ```
 CommitHash: 29ec1a67-b329-
@@ -41,7 +42,7 @@ After the commit information, a given number of spec items is appended. Spec ite
 The created structure is written to a .txt file with the help of `WriterService`. The writer service also ensures the correct formatting of a file (number of spaces and new lines).
 
 ## Service classes
-Here the applications and business logics are implemented.
+Here, the applications and business logics are implemented.
 ### SpecItemService
 `void savesDocument(String filename)`
 save or update a document in database
@@ -50,17 +51,17 @@ save or update a document in database
 save a multipart file in /src/main/resources/tmp
 
 ## Models
-The models are objects that are to be stored in database.
+The models are objects that are to be stored in a database.
 * Specitem: This is the main objects that we want to store.
 * Document: A document contains many specitems and user updates or add new specitems through it
 * Commit: contains commit information and allows versioning mechanism 
 
 ## Repositories
-Repositories serve as connector to the database and provide developers ways to query and save data. There is one repo for each model.
+Repositories serve as a connector to the database and provide developers ways to query and save data. There is one repo for each model.
 
 # Frontend
 We use React Router to navigate between pages and components. 
 ## Components
 * main_page: This component represents the home page (/).
-* specitems_page: This component represents the page where all specitems are shown and filtered (/specitems). It calls GET method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to be exported specitems in the next component.
-* export_page: This component represents the page where users can export saved specitems to downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
+* specitems_page: This component represents the page where all specitems are shown and filtered (/specitems). It calls a GET method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to be exported specitems in the next component.
+* export_page: This component represents the page where users can export saved specitems to a downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
