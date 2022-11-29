@@ -12,6 +12,33 @@ The Controller class provides the frontend REST API, with which it receives HTTP
 
 ## Importer classes
 
+## File generator
+
+The `filegenerator` package consists of a series of interfaces and the corresponding implementations for the file generation.
+The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility create only a specific number of attributes of a spec item, which are chosen at random. 
+The generation process follows a set of rules to create files that have a rigid structure. The following block depicts an exemplary file that follows the format:
+```
+CommitHash: 29ec1a67-b329-
+CommitDate: 2022-11-29 16:15:53
+CommitMsg: oz8q4u3seczhm1n4tt8j
+CommitAuthor: Williams Homenick
+
+
+
+
+Fingerprint: 6lx8knj3353789wy
+ShortName: SpecItem_0
+Category: Category3
+LC-Status: Status4
+UseInstead: SpecItem_32
+TraceRefs: SpecItem_30,SpecItem_62,SpecItem_58,SpecItem_59,SpecItem_99,SpecItem_72
+LongName: corrupti autem esse sit architecto repudiandae aut
+Content: totam]}]magnam][]qui](]ad]ipsam]iure]molestiae]||])]!]{]\t]*]explicabo]-]sint];]ipsam]iusto]expedita]|]\s+]qui]qui],]expedita] ]eos]]]
+```
+On the top of each generated file, there is commit information. All components of a commit but the commit date are randomly generated.
+The interface `CommitProvider` exposes a single method called `generateCommit`, which creates a `Commit` object populated with the necessary information.
+After the commit information, a given number of spec items is appended. Spec items are generated via `SpecItemProvider`. The content of each spec item is generated via `ContentCreator`. To stimulate the real environment, `ContentCreator` generates highly randomized content of various complexity. It can span over multiple lines and have plethora of different characters.
+
 ## Service classes
 Here the applications and business logics are implemented.
 ### SpecItemService
