@@ -68,4 +68,4 @@ We use React Router to navigate between pages and components.
 * **specitems_pag**e: This component represents the page where all specitems are shown and filtered (/specitems). It calls a GET method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to be exported specitems in the next component.
 * **export_page**: This component represents the page where users can export saved specitems to a downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
 ## Components
-* **CollapseContent**: this component contains full informations of a specitem, which can be expanded/hidden in the list of specitems on **specitems_page**.
+* **CollapseContent**: this component contains full informations of a specitem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
