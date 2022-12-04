@@ -44,15 +44,17 @@ The created structure is written to a .txt file with the help of `WriterService`
 ## Service classes
 Here, the applications and business logics are implemented.
 ### SpecItemService
-`void savesDocument(String filename)`
-save or update a document in database
+`void savesDocument(String filename)` save or update a document in database 
+
+Every time a specitem in the document is updated, i.e. there is already an existing specitem with the same shortName in the database, the system will create a new specitem with the same shortName but a different timestamp, which is the timestamp of the current commit. The one with latest timestamp is the most updated one. The reason for this approach is to allow user to view version change histories of specitems.
+
 ### FileStorageService
 `void storeFile(MultipartFile file, String filename)`
 save a multipart file in /src/main/resources/tmp
 
 ## Models
 The models are objects that are to be stored in a database.
-* Specitem: This is the main objects that we want to store.
+* Specitem: This is the main objects that we want to store. The unique key of a specitem is the combination of shortName and timeStamp.
 * Document: A document contains many specitems and user updates or add new specitems through it
 * Commit: contains commit information and allows versioning mechanism 
 
