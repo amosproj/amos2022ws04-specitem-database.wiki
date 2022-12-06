@@ -1,3 +1,12 @@
+# REST API
+
+Allowed HTTP methods:
+
+- GET
+- POST
+- DELETE
+- PUT
+
 ###  Uploading document: 
 > POST -> /upload/{document_name} 
 * saves the text file in the request's body as a document and its related SpecItem. 
