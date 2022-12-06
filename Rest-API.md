@@ -11,7 +11,7 @@ Allowed HTTP methods:
 
 |Path|Description|
 |---|---|
-|`/upload/{file_name}`|Uploads the file|
+|`/upload/{file_name}`|Uploads files containing a commit message along with several SpecItems. The file extension is `.txt`.|
 
 ###  Uploading document: 
 > POST -> /upload/{document_name} 
