@@ -7,11 +7,11 @@ Allowed HTTP methods:
 - DELETE
 - PUT
 
-## GET
+## POST
 
-|Path|Description|
-|---|---|
-|`/upload/{file_name}`|Uploads files containing a commit message along with several SpecItems. The file extension for `file_name` is `.txt`.|
+|Path|Example|Description|
+|---|---|---|
+|`/upload/{file_name}`|`/upload/testFile.txt`|Uploads files containing a commit message along with several SpecItems. The file extension for `file_name` is `.txt`.|
 
 ###  Uploading document: 
 > POST -> /upload/{document_name} 
