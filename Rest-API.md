@@ -11,4 +11,4 @@ Allowed HTTP methods:
 
 |Path|Example|Description|
 |---|---|---|
-|`/upload/{file_name}`|`/upload/testFile.txt`|Uploading files containing a commit message along with SpecItems. The file extension for `file_name` is `.txt`. Status code `500`will be sent back in case of an internal server error. Status code `400` will be sent back if the document cannot be stored to the database (probably wrong file format or wrong content format). Status code `201` will be sent back if the the upload was successful.
+|`/upload/{file_name}`|`/upload/testFile.txt`|Uploading files containing a commit message along with SpecItems. The file extension for `file_name` is `.txt`. A multipart request is expected with the corresponding request parameter `file`. Status code `500`will be sent back in case of an internal server error. Status code `400` will be sent back if the document cannot be stored to the database (probably wrong file format or wrong content format). Status code `201` will be sent back if the the upload was successful.
