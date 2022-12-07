@@ -14,7 +14,7 @@ Carry out the following steps to run the application:
 
 ### Trouble-shooting
 
-If you're encouraging any problems running the app using docker, please check on the following points.
+If you're encountering any problems running the app using docker, please check on the following points.
 1. Make sure that these properties are set as follows: 
 ```
 spring.datasource.url=jdbc:postgresql://db:5432/specitems
