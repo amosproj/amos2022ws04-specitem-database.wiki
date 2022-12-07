@@ -7,6 +7,12 @@ Allowed HTTP methods:
 - DELETE (not implemented yet)
 - PUT (not implemented yet)
 
+## GET
+
+|Path|Example|Description|
+|---|---|---|
+|`/get/{id}`|`get/id2`|Retrieving a specific SpecItem by ID. Status code `200` will be sent back if the SpecItem was found. Status code `404` will be sent back if the SpecItem couldn't be found.|
+
 ## POST
 
 |Path|Example|Description|
