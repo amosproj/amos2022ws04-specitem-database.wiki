@@ -4,8 +4,8 @@ Allowed HTTP methods:
 
 - GET
 - POST
-- DELETE
-- PUT
+- DELETE (not implemented yet)
+- PUT (not implemented yet)
 
 ## POST
 
