@@ -11,7 +11,8 @@ Allowed HTTP methods:
 
 |Path|Example|Description|
 |---|---|---|
-|`/get/{id}`|`get/id2`|Retrieving a specific SpecItem by ID. Status code `200` will be sent back if the SpecItem was found. Status code `404` will be sent back if the SpecItem couldn't be found.|
+|`/get/{id}`|`/get/id2`|Retrieving a specific SpecItem by ID. Status code `200` will be sent back if the SpecItem was found. Status code `404` will be sent back if the SpecItem couldn't be found.|
+|`/get/all`|- `/get/all` - `/get/all?page={page}`|Retrieving all SpecItems regarding
 
 ## POST
 
