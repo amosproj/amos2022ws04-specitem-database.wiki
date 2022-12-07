@@ -12,6 +12,17 @@ Carry out the following steps to run the application:
 3. Run the following command: `docker-compose up`.
 4. You can now visit `localhost:3000` and start interacting with the app.
 
+### Trouble-shooting
+
+If you're encouraging any problems running the app using docker, please check on the following points.
+1. Make sure that these properties are set as follows: 
+```
+spring.datasource.url=jdbc:postgresql://db:5432/specitems
+spring.datasource.username=postgres
+spring.datasource.password=password123
+```
+2. Run `docker ps` and make sure that no other containers are running that have the same name and/or use the ports: `5432`, `8080`, `3000`.
+
 ## Option 2: Starting components manually
 
 **Requirements**: Git, Maven, npm, and postgres should be installed on your machine.
