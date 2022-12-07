@@ -1,5 +1,11 @@
 # REST API
 
+Non-production usage:
+
+```
+localhost:8080/insert_your_desired_path_here
+```
+
 Allowed HTTP methods:
 
 - GET
