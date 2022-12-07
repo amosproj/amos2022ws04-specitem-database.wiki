@@ -12,7 +12,7 @@ Allowed HTTP methods:
 |Path|Example|Description|
 |---|---|---|
 |`/get/{id}`|`/get/id2`|Retrieving a specific SpecItem by ID. Status code `200` will be sent back if the SpecItem was found. Status code `404` will be sent back if the SpecItem couldn't be found.|
-|`/get/all`|`/get/all` or `/get/all?page={page}`|Retrieving all SpecItems. Amount of returned SpecItem is limited by `page`. The default value for `page` is 1. Status code `200` will be sent back in case of a successful fetch. If not, status code `404` will be sent back.|
+|`/get/all`|`/get/all` or `/get/all?page={page}`|Retrieving all SpecItems. Amount of returned SpecItem is limited by `page`. The default value for `page` is 1. The maximum value is 50. SpecItems are sorted by the SpecItem's attribute `shortName` in ascending order. Status code `200` will be sent back in case of a successful fetch. If not, status code `404` will be sent back.|
 
 ## POST
 
