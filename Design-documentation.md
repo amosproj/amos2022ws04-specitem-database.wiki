@@ -37,13 +37,20 @@ The created structure is written to a .txt file with the help of `WriterService`
 ## Service classes
 Here, the applications and business logics are implemented.
 ### SpecItemService
-`void savesDocument(String filename)` save or update a document in database 
-
+* `void savesDocument(String filename)` 
+saves or updates a document in database 
 Every time a specitem in the document is updated, i.e. there is already an existing specitem with the same shortName in the database, the system will create a new specitem with the same shortName but a different timestamp, which is the timestamp of the current commit. The one with latest timestamp is the most updated one. The reason for this approach is to allow user to view version change histories of specitems.
+
+* `List<CompareResult> compare(String id, LocalDateTime t1, LocalDateTime t2)` 
+queries the database for these 2 versions of the specified specitem and compares them. It thows `IllegalArgumentException` if no such specitem exists in database.
 
 ### FileStorageService
 `void storeFile(MultipartFile file, String filename)`
 save a multipart file in /src/main/resources/tmp
+
+### SpecitemComparator
+`List<CompareResult> compare(SpecItem s1, SpecItem s2)`
+compares two versions of specitem and returns list of columns that are different.
 
 ## Models
 The models are objects that are to be stored in a database.
