@@ -54,9 +54,10 @@ compares two versions of specitem and returns list of columns that are different
 
 ## Models
 The models are objects that are to be stored in a database.
-* Specitem: This is the main objects that we want to store. The unique key of a specitem is the combination of shortName and timeStamp.
-* Document: A document contains many specitems and user updates or add new specitems through it
-* Commit: contains commit information and allows versioning mechanism 
+- Specitem: This is the main objects that we want to store. The unique key of a specitem is the combination of shortName and timeStamp.
+     - Tags: The tags are stored in a string, separated by commas. The format of a tag is Key:Value. So the list looks e.g. like "Key1:Value1, Key2:Value2".
+- Document: A document contains many specitems and user updates or add new specitems through it
+- Commit: contains commit information and allows versioning mechanism 
 
 ## Repositories
 Repositories serve as a connector to the database and provide developers with ways to query and save data. Developers can use the already-defined functions from Spring Boot or create their own custom SQL queries. There is one repo for each model.
