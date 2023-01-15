@@ -1,16 +1,23 @@
-## Problematic characters
+# Special characters
+
+## Solved
 
 - `+`: solved
 - `/`: solved
 - `\`: solved
 - ASCII characters: solved
 
+## Bug?
 - `%`: wrong return value
+
+## Problematic characters
 
 - `´`: misinterpreted
 - `°`: misinterpreted
 - `§`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü): not covered
+
+# Supplements
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
