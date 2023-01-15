@@ -6,7 +6,8 @@
 - `\`: network error
 - `´`: misinterpreted
 - `°`: misinterpreted
-- Non-ASCII-characters (including ä, ö, and ü)
+- Non-ASCII-characters (including ä, ö, and ü): not covered
+- All other characters: solved
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
