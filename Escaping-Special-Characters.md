@@ -11,6 +11,7 @@ Here is an example with the search pattern `!"§$%&/(`.
 
 <img width="424" alt="image" src="https://user-images.githubusercontent.com/58821481/212561891-26ee1905-d741-48b5-9c17-c5448541db5c.png">
 
+<img width="1289" alt="image" src="https://user-images.githubusercontent.com/58821481/212562305-731c9759-19fb-4ed3-8788-66ab28356540.png">
 
 ## Solved
 
