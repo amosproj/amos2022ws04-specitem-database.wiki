@@ -1,14 +1,16 @@
 ## Problematic characters
 
-- `%`: wrong return value
 - `+`: solved
 - `/`: solved
 - `\`: solved
+- ASCII characters: solved
+
+- `%`: wrong return value
+
 - `´`: misinterpreted
 - `°`: misinterpreted
 - `§`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü): not covered
-- All other characters: solved
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
