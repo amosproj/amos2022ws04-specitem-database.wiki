@@ -2,6 +2,10 @@
 
 https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character-code-chart-2/
 
+## How to encode special characters in JavaScript
+
+https://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent
+
 ## URLDecoder (`+` and `%`)
 
 **Problem**: Characters that get encoded have % and + signs in them, so although this helps with % and + characters in a string, it also doesn't decode things like %20 (space) because you are taking out the percent before decoding.
