@@ -2,6 +2,8 @@
 
 The previous implementation crashed when we use special characters like `/` in the search field. In order to prevent our app from crashing, a 2-step encoding mechanism has been developed. Firstly, the search pattern entered by the user will be converted using percent encoding into the hex code representation. During the second step, the hex code string will be encoded using `encodeURIComponent()`.
 
+The conversion from the original string into a hex representation is required as all characters will be affected. The `encodeURIComponent()` function only consider certain special characters (not all special characters are covered) which causes troubled using `/` and `\` resulting in an error code `400 Bad Request`. 
+
 ## Solved
 
 The following are handled properly:
