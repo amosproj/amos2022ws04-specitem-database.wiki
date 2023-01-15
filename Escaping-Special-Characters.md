@@ -4,7 +4,7 @@
 - `+`
 - `/`
 - `\`
-- `\´`
+- `´`
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
