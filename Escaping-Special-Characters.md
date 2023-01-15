@@ -1,3 +1,10 @@
+## Problematic characters
+
+- `%`
+- `+`
+- `/`
+- `\`
+
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
 Link: https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character-code-chart-2/
