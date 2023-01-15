@@ -6,6 +6,7 @@
 - `\`: network error
 - `´`: misinterpreted
 - `°`: misinterpreted
+- `§`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü): not covered
 - All other characters: solved
 
