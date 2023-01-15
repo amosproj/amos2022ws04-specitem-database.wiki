@@ -16,7 +16,10 @@ Link: https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character
 
 ## How to encode special characters in JavaScript
 
-Link: https://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent
+- https://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent
+- https://stackoverflow.com/questions/332872/encode-url-in-javascript
+- https://stackoverflow.com/questions/2992231/slashes-in-url-variables
+- https://tutorial.eyehunts.com/js/javascript-escape-backslash-example-code/
 
 ## How to convert a string into a hex representation
 
@@ -28,4 +31,4 @@ Link: https://gist.github.com/valentinkostadinov/5875467
 
 **Solution**: A solution is to replace %2B (+) and %25 (%) instead.
 
-Source: https://stackoverflow.com/questions/6067673/urldecoder-illegal-hex-characters-in-escape-pattern-for-input-string
+- https://stackoverflow.com/questions/6067673/urldecoder-illegal-hex-characters-in-escape-pattern-for-input-string
