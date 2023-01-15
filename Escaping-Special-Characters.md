@@ -6,7 +6,7 @@
 - `\`
 - `´`
 - `°`
-- Non-ASCII-characters
+- Non-ASCII-characters (including ä, ö, and ü)
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
