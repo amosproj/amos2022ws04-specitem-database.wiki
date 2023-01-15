@@ -1,10 +1,14 @@
 ## ASCII Table – Hex to ASCII Value Character Code Chart
 
-https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character-code-chart-2/
+Link: https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character-code-chart-2/
 
 ## How to encode special characters in JavaScript
 
-https://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent
+Link: https://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent
+
+## How to convert a string into a hex representation
+
+Link: https://gist.github.com/valentinkostadinov/5875467
 
 ## URLDecoder (`+` and `%`)
 
