@@ -2,8 +2,8 @@
 
 - `%`: wrong return value
 - `+`: solved
-- `/`: network error
-- `\`: network error
+- `/`: solved
+- `\`: solved
 - `´`: misinterpreted
 - `°`: misinterpreted
 - `§`: misinterpreted
