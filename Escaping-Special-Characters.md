@@ -1,11 +1,11 @@
 ## Problematic characters
 
-- `%`
-- `+`
-- `/`
-- `\`
-- `´`
-- `°`
+- `%`: wrong return value
+- `+`: solved
+- `/`: network error
+- `\`: network error
+- `´`: misinterpreted
+- `°`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü)
 
 ## ASCII Table – Hex to ASCII Value Character Code Chart
