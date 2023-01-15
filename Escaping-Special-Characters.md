@@ -5,6 +5,9 @@ The previous implementation crashed when we use special characters like `/` in t
 The conversion from the original string into a hex representation is required as all characters will be affected. The `encodeURIComponent()` function only considers a certain set of special characters (not all special characters are covered) which causes troubles using `/` and `\` resulting in an error code `400 Bad Request`. Furthermore, `+` and `%` won't be recognized as `encodeURIComponent()` uses the percent encoding. For example, if we look for `%68%69`, the resulting search pattern is `hi`. In this case, `%68%69` is interpreted as 2 characters encoded (i.e. `hi`) in percent encoding using a hex representation, **although we were looking for the search pattern `%68%69`**. 
 
 The decoding mechanism happens in the reverse order.
+**Note**: An extra step is made before using `URLDecoder.decode()` (cf. section _URLDecoder_).
+
+Here is an example with the search pattern `!"§$%&/(`.
 
 <img width="424" alt="image" src="https://user-images.githubusercontent.com/58821481/212561891-26ee1905-d741-48b5-9c17-c5448541db5c.png">
 
