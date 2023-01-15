@@ -2,15 +2,22 @@
 
 ## Solved
 
+The following are handled properly:
+
 - `+`: solved
 - `/`: solved
 - `\`: solved
 - ASCII characters: solved
 
 ## Bug?
+
+The following characters exhibit an unusual behaviour:
+
 - `%`: wrong return value
 
 ## Problematic characters
+
+The following characters are not recognized properly:
 
 - `´`: misinterpreted
 - `°`: misinterpreted
