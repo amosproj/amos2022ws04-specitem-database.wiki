@@ -1,4 +1,4 @@
-# ASCII Table – Hex to ASCII Value Character Code Chart
+## ASCII Table – Hex to ASCII Value Character Code Chart
 
 https://www.freecodecamp.org/news/ascii-table-hex-to-ascii-value-character-code-chart-2/
 
