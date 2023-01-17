@@ -15,26 +15,18 @@ Here is an example with the search pattern `!"§$%&/(`.
 
 ## Solved
 
-The following are handled properly:
+The following characters are handled properly:
 
-- `+`: solved
-- `/`: solved
-- `\`: solved
-- ASCII characters: solved
-
-## Bug?
-
-The following characters exhibit an unusual behaviour:
-
+- `+`
+- `/`
+- `\`
 - `%`: wrong return value
+- ASCII characters: solved
 
 ## Problematic characters
 
 The following characters are not recognized properly:
 
-- `´`: misinterpreted
-- `°`: misinterpreted
-- `§`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü): not covered
 
 **Note**: Char set which has been used is UTF-8.
