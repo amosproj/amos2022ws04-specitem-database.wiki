@@ -63,3 +63,7 @@ Link: https://gist.github.com/valentinkostadinov/5875467
 **Solution**: A solution is to replace %2B (+) and %25 (%) instead.
 
 - https://stackoverflow.com/questions/6067673/urldecoder-illegal-hex-characters-in-escape-pattern-for-input-string
+
+## Escaping `#` in SQL
+
+- https://stackoverflow.com/questions/64910627/how-do-i-search-percentage-sign-in-text-using-ilike-operator-in-postgresql
