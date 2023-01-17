@@ -37,7 +37,7 @@ The following characters are not recognized properly:
 - `§`: misinterpreted
 - Non-ASCII-characters (including ä, ö, and ü): not covered
 
-**Note**: Char set which has been used is UTF-16.
+**Note**: Char set which has been used is UTF-8.
 
 # Supplements
 
