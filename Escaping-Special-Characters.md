@@ -20,8 +20,8 @@ The following characters are handled properly:
 - `+`
 - `/`
 - `\`
-- `%`: wrong return value
-- ASCII characters: solved
+- `%`
+- ASCII characters
 
 ## Problematic characters
 
