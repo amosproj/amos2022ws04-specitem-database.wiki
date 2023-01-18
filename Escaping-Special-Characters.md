@@ -59,3 +59,7 @@ Link: https://gist.github.com/valentinkostadinov/5875467
 ## Escaping `#` in SQL
 
 - https://stackoverflow.com/questions/64910627/how-do-i-search-percentage-sign-in-text-using-ilike-operator-in-postgresql
+
+## application/x-www-form-urlencoded
+
+- https://url.spec.whatwg.org/#application/x-www-form-urlencoded
