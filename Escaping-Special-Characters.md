@@ -63,3 +63,7 @@ Link: https://gist.github.com/valentinkostadinov/5875467
 ## application/x-www-form-urlencoded
 
 - https://url.spec.whatwg.org/#application/x-www-form-urlencoded
+
+## URLDecoder
+
+- https://docs.oracle.com/javase/8/docs/api/java/net/URLDecoder.html
