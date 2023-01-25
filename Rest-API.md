@@ -10,7 +10,7 @@ Allowed HTTP methods:
 
 - GET
 - POST
-- DELETE (not implemented yet)
+- DELETE
 - PUT (not implemented yet)
 
 ## GET
@@ -31,3 +31,9 @@ Allowed HTTP methods:
 |Path|Example|Description|
 |---|---|---|
 |`/upload/{file_name}`|`/upload/testFile.txt`|Uploading files containing a commit message along with SpecItems. The file extension for `file_name` is `.txt`. A multipart request is expected with the corresponding request parameter `file`. Status code `201` will be sent back if the upload was successful. Status code `400` will be sent back if the document cannot be stored to the database (probably wrong file format or wrong content format). Status code `500` will be sent back in case of an internal server error.|
+
+## DELETE
+
+|Path|Example|Description|
+|---|---|---|
+|`/delete/{id}`|`/delete/ID22`|Deleting SpecItems from the database.|
