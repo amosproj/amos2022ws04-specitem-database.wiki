@@ -31,6 +31,7 @@ Allowed HTTP methods:
 |Path|Example|Description|
 |---|---|---|
 |`/upload/{file_name}`|`/upload/testFile.txt`|Uploading files containing a commit message along with SpecItems. The file extension for `file_name` is `.txt`. A multipart request is expected with the corresponding request parameter `file`. Status code `201` will be sent back if the upload was successful. Status code `400` will be sent back if the document cannot be stored to the database (probably wrong file format or wrong content format). Status code `500` will be sent back in case of an internal server error.|
+|`/post/tags`|`/post/tags`|Updating the tags of a specitem. The user needs to pack a JSON-object of the mentioned specitem with the updated tags (with parameter `tagList`) in the request body. The list of tags is a string separated by comma. Each tag has the form `{key}:{value}`|
 
 ## DELETE
 
