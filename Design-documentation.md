@@ -1,3 +1,6 @@
+# Overview
+The application consists of two parts: the backend and the frontend. The frontend is a REACT-based web client that provides the user an easy way to use the application and uses the REST-API from the backend. The backend is a spring boot application where all the business logics are implemented. We use Postgresql to store the data. 
+
 # Backend
 ## SpringApplication class
 This is the main class of this application. To run the server, this main class needs to be run.
@@ -50,7 +53,12 @@ save a multipart file in /src/main/resources/tmp
 
 ### SpecitemComparator
 `List<CompareResult> compare(SpecItem s1, SpecItem s2)`
-compares two versions of specitem and returns list of columns that are different.
+compares two versions of a specitem and returns list of columns that are different.
+`List<CompareResultMarkup> compareMarkup(SpecItem old, SpecItem updated)`
+compares two versions of a specitem and returns the difference as a String with html tag
+
+### TagService
+used for fetching previous tags of an specitem and saving new tags
 
 ## Models
 The models are objects that are to be stored in a database.
@@ -59,16 +67,23 @@ The models are objects that are to be stored in a database.
 - Document: A document contains many specitems and user updates or add new specitems through it
 - Commit: contains commit information and allows versioning mechanism 
 
+This is the ER-Diagram modeling the objects being stored in the database.
+![image](https://user-images.githubusercontent.com/58191204/217034619-74ff919d-5b24-40d3-bc20-0cc8da1fcba9.png)
+
 ## Repositories
 Repositories serve as a connector to the database and provide developers with ways to query and save data. Developers can use the already-defined functions from Spring Boot or create their own custom SQL queries. There is one repo for each model.
+
+## Configuration
+There are web, file and database configurations.
 
 # Frontend
 We use React Router to navigate between pages and components. 
 ## Pages
+Please refer to the [REST-API documentation](https://github.com/amosproj/amos2022ws04-specitem-database/wiki/Rest-API) for more details about the Http-methods used in this section. 
 * **main_page**: This component represents the home page (/).
-* **specitems_pag**e: This component represents the page where all specitems are shown and filtered (/specitems). It calls a GET method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to-be-exported specitems in the next component.
-* **specitem_page**: This component represents the page where a specific specitem is shown. It calls a GET method to the server to get a specitem. It is also possible to add tags to a specitem on this page.
-* **specitem_history**: This component represents the page where the history of a specific specitem is shown. It calls a GET method to the server to get all versions of a specitem
+* **specitems_pag**e: This component represents the page where all specitems are shown and filtered (/specitems). It calls a GET(/get/all or /get/cont) method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to-be-exported specitems in the next component.
+* **specitem_page**: This component represents the page where a specific specitem is shown. It calls a GET(/get/{id}) method to the server to get a specitem. It is also possible to add tags to a specitem on this page using POST request.
+* **specitem_history**: This component represents the page where the history of a specific specitem is shown. It calls a GET(/get/history/{id}) method to the server to get all versions of a specitem. The comparision of two versions can be done and the result is can be fetched by sending GET(/compare) request.
 * **export_page**: This component represents the page where users can export saved specitems to a downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
 ## Components
 * **CollapseContent**: this component contains full informations about a specitem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
