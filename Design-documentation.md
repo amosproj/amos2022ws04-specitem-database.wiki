@@ -88,3 +88,4 @@ Please refer to the [REST-API documentation](https://github.com/amosproj/amos202
 ## Components
 * **CollapseContent**: this component contains full informations about a specitem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
 * **PageBar**: for the user to navigate between different pages and set the page state accordingly. It calls GET method /pageNumber to get the maximum page number.
+* **TagInput**: contains functions to add and delete tag and a view of existing tags belonging to an specitem
