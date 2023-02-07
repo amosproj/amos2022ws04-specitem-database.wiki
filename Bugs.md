@@ -4,6 +4,8 @@ The purpose of this page is to track the current bugs in the software. A detaile
 
 ## Priority levels
 
+The priority levels are sorted by severity from high to low:
+
 1. URGENT
 2. HIGH
 3. MEDIUM
