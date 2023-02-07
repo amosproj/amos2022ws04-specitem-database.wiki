@@ -108,6 +108,6 @@ Please refer to the [REST-API documentation](https://github.com/amosproj/amos202
 * **export**: This component represents the page where users can export saved SpecItems to a downloadable text file (/export). The SpecItems that are saved in specitems_page component are forwarded by its parent main_page to here.
 
 ## Components
-* **CollapseContent**: this component contains full informations about a SpecItem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
-* **PageBar**: for the user to navigate between different pages and set the page state accordingly. It calls GET method /pageNumber to get the maximum page number.
-* **TagInput**: contains functions to add and delete tag and a view of existing tags belonging to a SpecItem.
+* **collapseContent**: this component contains full informations about a SpecItem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page** and **specitem_history**. 
+* **pageBar**: for the user to navigate between different pages on the **specitems_page** and set the page state accordingly. It calls GET method /pageNumber to get the maximum page number.
+* **tagsinput**: contains functions to add and delete tag and a view of existing tags belonging to a SpecItem on the **specitem_page**.
