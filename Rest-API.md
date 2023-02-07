@@ -11,7 +11,6 @@ Allowed HTTP methods:
 - GET
 - POST
 - DELETE
-- PUT (not implemented yet)
 
 ## GET
 
