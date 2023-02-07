@@ -12,7 +12,7 @@ In order to handle the information that comes with each document we need a tool 
 ## File generator
 
 The `filegenerator` package consists of a series of interfaces and the corresponding implementations for the file generation.
-The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility to create only a specific number of attributes of a SpecItem, which are chosen at random. 
+The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of SpecItems to be made. An additional method accepts a parameter that describes the desired number of incomplete SpecItems to be created. This method gives the possibility to create only a specific number of attributes of a SpecItem, which are chosen at random. 
 The generation process follows a set of rules to create files that have a rigid structure. The following block depicts an exemplary file that follows the format:
 ```
 CommitHash: 29ec1a67-b329-
