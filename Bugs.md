@@ -1,7 +1,7 @@
 The purpose of this page is to track the current bugs in the software. A detailed description of each bug can be found in the corresponding GitHub issue in the [board](https://github.com/orgs/amosproj/projects/9).
 
-| Description | Status | Priority | Link to the bug report |
-|-------------|--------|----------|------------------------|
-| Multiple tags can't be added | CLOSED | HIGH | https://github.com/orgs/amosproj/projects/9/views/1pane=issue&itemId=17749054 |
-|             |        |          |                        |
-|             |        |          |                        |
+| Short description | Priority | Long description |
+|-------------|----------|------------------------|
+| Unable to export the history of a SpecItem | LOW | The data model of a SpecItem has changed and contains more information (columns/attributes/...) than the initial data model. The respecting export function hasn't been updated yet. |
+| Version counter doesn’t work properly. | LOW | The version counter for a given SpecItem operates in a global scope. It increments if any newly created SpecItem is added to the database. Possible desired behaviour: every SpecItem should have their own version counter. |
+| Uploading a file with commit information and SpecItems results in a 500 internal server error. | LOW | |
