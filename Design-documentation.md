@@ -12,7 +12,7 @@ In order to handle the information that comes with each document we need a tool 
 ## File generator
 
 The `filegenerator` package consists of a series of interfaces and the corresponding implementations for the file generation.
-The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility to create only a specific number of attributes of a spec item, which are chosen at random. 
+The main interface, which acts as an entry point for the generation process, is named `FileGenerator` and exposes the methods for creating a file. Each procedure takes the name of the target file and the number of spec items to be made. An additional method accepts a parameter that describes the desired number of incomplete spec items to be created. This method gives the possibility to create only a specific number of attributes of a SpecItem, which are chosen at random. 
 The generation process follows a set of rules to create files that have a rigid structure. The following block depicts an exemplary file that follows the format:
 ```
 CommitHash: 29ec1a67-b329-
@@ -34,7 +34,7 @@ Content: totam]}]magnam][]qui](]ad]ipsam]iure]molestiae]||])]!]{]\t]*]explicabo]
 ```
 On the top of each generated file, there is commit information. All components of a commit but the commit date are randomly generated.
 The interface `CommitProvider` exposes a single method called `generateCommit`, which creates a `Commit` object populated with the necessary information.
-After the commit information, a given number of spec items is appended. Spec items are generated via `SpecItemProvider`. The content of each spec item is generated via `ContentCreator`. `ContentCreator` generates highly randomized content of various complexity. The created content can span multiple lines and have many different characters.
+After the commit information, a given number of SpecItems is appended. SpecItems are generated via `SpecItemProvider`. The content of each SpecItem is generated via `ContentCreator`. `ContentCreator` generates highly randomized content of various complexity. The created content can span multiple lines and have many different characters.
 The created structure is written to a .txt file with the help of `WriterService`. The writer service also ensures the correct formatting of a file (number of spaces and new lines).
 
 ## Service classes
@@ -42,7 +42,7 @@ Here, the applications and business logics are implemented.
 ### SpecItemService
 * `void savesDocument(String filename)` 
 saves or updates a document in database 
-Every time a specitem in the document is updated, i.e. there is already an existing specitem with the same shortName in the database, the system will create a new specitem with the same shortName but a different timestamp, which is the timestamp of the current commit. The one with latest timestamp is the most updated one. The reason for this approach is to allow user to view version change histories of specitems.
+Every time a specitem in the document is updated, i.e. there is already an existing SpecItem with the same shortName in the database, the system will create a new SpecItem with the same shortName but a different timestamp, which is the timestamp of the current commit. The one with latest timestamp is the most updated one. The reason for this approach is to allow users to view version change histories of SpecItems.
 
 * `List<CompareResult> compare(String id, LocalDateTime t1, LocalDateTime t2)` 
 queries the database for these 2 versions of the specified specitem and compares them. It thows `IllegalArgumentException` if no such specitem exists in database.
