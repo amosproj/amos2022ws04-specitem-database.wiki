@@ -47,6 +47,30 @@ Every time a specitem in the document is updated, i.e. there is already an exist
 * `List<CompareResult> compare(String id, LocalDateTime t1, LocalDateTime t2)` 
 queries the database for these 2 versions of the specified specitem and compares them. It thows `IllegalArgumentException` if no such specitem exists in database.
 
+* `TagInfo completeTagAdditionProcess(final SpecItem taggedSpecItem, final String newTags)`
+updates the tags of the taggedSpecItem with the newTags by creating a new version of that SpecItem.
+
+* `List<SpecItem> getListOfSpecItemsByContent(String content, int page)`
+filters the list of the (current) SpecItems by content
+
+* `List<SpecItem> getListOfSpecItemsByIDAndContent(String shortName, String content)`
+filters among all versions of the SpecItem (its history) with shortname by content
+
+* `List<SpecItem> getAllSpecItems(int page)`
+gets the list of all (current) SpecItems on the i-th page. Every page consists of maximal 50 SpecItems.
+
+* `SpecItem getSpecItemById(String shortname)`
+gets the (current) SpecItem with shortname
+
+* `List<SpecItem> getListOfSpecItemsById(String shortname)`
+gets all versions (history) of the SpecItem with shortname
+
+* `void deleteSpecItemById(String shortname)`
+marks the latest SpecItem with shortname as deleted
+
+* `int getPageNumber()`
+calculates the maximum page number of SpecItem in database.
+
 ### FileStorageService
 `void storeFile(MultipartFile file, String filename)`
 save a multipart file in /src/main/resources/tmp
