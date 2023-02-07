@@ -2,6 +2,8 @@
 Welcome to the user's documentation of Specitem Database. This page is meant to teach you how to use the web interface of our application to manage specification items (or specitem for short). If you are interested in only using the API, please refer to [here](https://github.com/amosproj/amos2022ws04-specitem-database/wiki/Rest-API). If your server is already deployed, please change the server IP-adress in the file `/frontend/src/constants/serverAdress.js`, accordingly.
 
 # Adding or updating 
+![image](https://user-images.githubusercontent.com/58191204/217291562-dbf0d0d9-6629-420c-aece-49ab2569e8ee.png)
+
 After building and starting our program, you will see the homepage of the web application. To add or update specitems, you need to click on the "Add Document" button, which will link you to a new page. 
 On this page, with "Select File" button, you can choose the text file containing the specitems you want to add. The text file must have the following [format](https://github.com/amosproj/amos2022ws04-specitem-database/wiki/File-Format). The process ends with the "Upload Document" button. The user will receive a success message back if the upload is successful and the new specitems are stored on the server, or an error message if the file format happens to be incorrect. The updating happens in a similar process. The already existing specitems on the server that have the same short names (or ID) as the new ones will be overwritten.
 
