@@ -7,7 +7,7 @@ This is the main class of this application. To run the server, this main class n
 ## Controller class
 Refer to: https://github.com/amosproj/amos2022ws04-specitem-database/wiki/Rest-API
 ## Importer classes
-In order to handle the information that comes with each document we need a tool that parses it. Therefore, we have implemented the function `processFile()` which reads the whole document and separates the commit information at the beginning and each specification item. Afterward, we use the `getSpecItemsFromString()` function to assign the correct values to each of the specItem's attributes. This happens by the help of a regular expression which matches the values from the new split strings after the document is processed. The same function exists for the commit's data.
+In order to handle the information that comes with each document we need a tool that parses it. Therefore, we have implemented the function `processFile()` which reads the whole document and separates the commit information at the beginning and each SpecItem. Afterward, we use the `getSpecItemsFromString()` function to assign the correct values to each of the specItem's attributes. This happens by the help of a regular expression which matches the values from the new split strings after the document is processed. The same function exists for the commit's data.
 
 ## File generator
 
