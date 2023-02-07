@@ -81,9 +81,6 @@ compares two versions of a specitem and returns list of columns that are differe
 `List<CompareResultMarkup> compareMarkup(SpecItem old, SpecItem updated)`
 compares two versions of a SpecItem and returns the difference as a String with html tag
 
-### TagService
-Used for fetching previous tags of a SpecItem and saving new tags.
-
 ## Models
 The models are objects that are to be stored in a database.
 - SpecItem: This is the main object that we want to store. The unique key of a SpecItem is the combination of shortName and timeStamp.
