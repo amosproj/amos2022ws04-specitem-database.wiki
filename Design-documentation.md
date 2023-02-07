@@ -55,17 +55,17 @@ save a multipart file in /src/main/resources/tmp
 `List<CompareResult> compare(SpecItem s1, SpecItem s2)`
 compares two versions of a specitem and returns list of columns that are different.
 `List<CompareResultMarkup> compareMarkup(SpecItem old, SpecItem updated)`
-compares two versions of a specitem and returns the difference as a String with html tag
+compares two versions of a SpecItem and returns the difference as a String with html tag
 
 ### TagService
-used for fetching previous tags of an specitem and saving new tags
+Used for fetching previous tags of a SpecItem and saving new tags.
 
 ## Models
 The models are objects that are to be stored in a database.
-- Specitem: This is the main objects that we want to store. The unique key of a specitem is the combination of shortName and timeStamp.
+- SpecItem: This is the main object that we want to store. The unique key of a SpecItem is the combination of shortName and timeStamp.
      - Tags: The tags are stored in a string, separated by commas. The format of a tag is Key:Value. So the list looks e.g. like "Key1:Value1, Key2:Value2".
-- Document: A document contains many specitems and user updates or add new specitems through it
-- Commit: contains commit information and allows versioning mechanism 
+- Document: A document contains many SpecItems and user updates or add new SpecItems through it
+- Commit: contains commit information and allows versioning
 
 This is the ER-Diagram modeling the objects being stored in the database.
 ![image](https://user-images.githubusercontent.com/58191204/217034619-74ff919d-5b24-40d3-bc20-0cc8da1fcba9.png)
@@ -81,11 +81,12 @@ We use React Router to navigate between pages and components.
 ## Pages
 Please refer to the [REST-API documentation](https://github.com/amosproj/amos2022ws04-specitem-database/wiki/Rest-API) for more details about the Http-methods used in this section. 
 * **main_page**: This component represents the home page (/).
-* **specitems_pag**e: This component represents the page where all specitems are shown and filtered (/specitems). It calls a GET(/get/all or /get/cont) method to the server to get a (filtered) list of specitems. This component receives exportContext from its parent main_page, which relates to the list of to-be-exported specitems in the next component.
-* **specitem_page**: This component represents the page where a specific specitem is shown. It calls a GET(/get/{id}) method to the server to get a specitem. It is also possible to add tags to a specitem on this page using POST request.
-* **specitem_history**: This component represents the page where the history of a specific specitem is shown. It calls a GET(/get/history/{id}) method to the server to get all versions of a specitem. The comparision of two versions can be done and the result is can be fetched by sending GET(/compare) request.
-* **export_page**: This component represents the page where users can export saved specitems to a downloadable text file (/export). The specitems that are saved in specitems_page component are forwarded by its parent main_page to here. 
+* **specitems_page**: This component represents the page where all SpecItems are shown and filtered (/specitems). It calls a GET(/get/all or /get/cont) method to the server to get a (filtered) list of SpecItems. This component receives exportContext from its parent main_page, which relates to the list of to-be-exported SpecItems in the next component.
+* **specitem_page**: This component represents the page where a specific SpecItem is shown. It calls a GET(/get/{id}) method to the server to get a SpecItem. It is also possible to add tags to a SpecItem on this page using a POST request.
+* **specitem_history**: This component represents the page where the history of a specific SpecItem is shown. It calls a GET(/get/history/{id}) method to the server to get all versions of a SpecItem. The comparision of two versions can be done and the result is can be fetched by sending GET(/compare) request.
+* **export_page**: This component represents the page where users can export saved SpecItems to a downloadable text file (/export). The SpecItems that are saved in specitems_page component are forwarded by its parent main_page to here.
+
 ## Components
-* **CollapseContent**: this component contains full informations about a specitem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
+* **CollapseContent**: this component contains full informations about a SpecItem, which can be expanded/hidden by the 'Show' button in the list of specitems on **specitems_page**. 
 * **PageBar**: for the user to navigate between different pages and set the page state accordingly. It calls GET method /pageNumber to get the maximum page number.
-* **TagInput**: contains functions to add and delete tag and a view of existing tags belonging to an specitem
+* **TagInput**: contains functions to add and delete tag and a view of existing tags belonging to a SpecItem.
