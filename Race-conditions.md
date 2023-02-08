@@ -3,8 +3,10 @@ This page describes the attempts that were taken to solve the problem of race co
 According to the analysis of the current code basis, race conditions can occur in numerous scenarios, in particular:
 
 1. Two users simultaneously update the tags of the same spec item. One of them will commit first and persist their changes to the database. The second will commit later and overwrite the changes made by the first operation. Thus, there is a possibility of a silent data loss update.
-2. One user wants to update a spec item, for example, add some tags, while the other wants to delete it. 
+2. One user wants to update a spec item, for example, add some tags, while the other wants to delete it (a further investigation is needed here).
 3. Multiple users add the same documents that contain identical spec items. 
+
+The version of the software involved in the main branch, **does not** solve the race conditions in the tag addition function. The attempt to solve the problem is presented on a separate branch called _dev_rc_. Some tests for checking the race conditions are also there, but for the reasons depicted below, they are not successful. 
 
 The third problem has been solved adequately. The solution to the first and the second is only partial and unstable. Further work is necessary to arrive at a satisfactory answer to the problem. 
 
