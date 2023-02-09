@@ -6,7 +6,7 @@ According to the analysis of the current code basis, race conditions can occur i
 2. One user wants to update a spec item, for example, add some tags, while the other wants to delete it (a further investigation is needed here).
 3. Multiple users add the same documents that contain identical spec items. 
 
-The version of the software involved in the main branch, **does not** solve the race conditions in the tag addition function. The attempt to solve the problem is presented on a separate branch called _dev_rc_. Some tests for checking the race conditions are also there, but for the reasons depicted below, they are not successful. 
+The version of the software involved in the main branch, **does not** solve the race conditions in the tag addition function. The attempt to solve the problem is presented on a separate branch called _dev_raceConditions_. Some test-template for checking the race conditions are provided in the code (`TaggingMechanismTest`, `TaggingRaceConditionsTest`), but for the reasons depicted below, they are not successful. 
 
 The third problem has been solved adequately. The solution to the first and the second is only partial and unstable. Further work is necessary to arrive at a satisfactory answer to the problem. 
 
